@@ -634,8 +634,8 @@
           const normalizedData = normalizeData(formData);
 
           const url = user
-            ? `http://localhost:3001/api/users/${user._id}`
-            : `http://localhost:3001/api/users`;
+            ? `https://user-management-80ji.onrender.com/api/users/${user._id}`
+            : `https://user-management-80ji.onrender.com/api/users`;
 
           const method = user ? "PUT" : "POST";
 
@@ -726,7 +726,7 @@
         const fetchUsers = () => {
           // Chuẩn hóa search - loại bỏ khoảng trắng thừa
           const normalizedSearch = search.trim();
-          const url = `http://localhost:3001/api/users?page=${page}&limit=${limit}&search=${encodeURIComponent(
+          const url = `https://user-management-80ji.onrender.com/api/users?page=${page}&limit=${limit}&search=${encodeURIComponent(
             normalizedSearch
           )}`;
 
@@ -775,7 +775,7 @@
 
         // Delete user với xử lý lỗi chi tiết
         const deleteUser = (id) => {
-          fetch(`http://localhost:3001/api/users/${id}`, {
+          fetch(`https://user-management-80ji.onrender.com/api/users/${id}`, {
             method: "DELETE",
           })
             .then(async (res) => {
